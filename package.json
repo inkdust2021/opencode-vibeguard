@@ -7,12 +7,14 @@
   "exports": "./src/index.js",
   "files": [
     "src",
+    "server.js",
+    "index.js",
     "README-zh.md",
     "vibeguard.config.json.example"
   ],
   "scripts": {
     "test": "node --test",
-    "prepack": "npm test"
+    "prepublishOnly": "npm test"
   },
   "keywords": [
     "opencode",
